@@ -1,39 +1,89 @@
-# Handwritten Digit Classification using KNN
+# Handwritten Digit Classification using Machine Learning
 
 ## Project Overview
-This project focuses on recognizing handwritten digits (0–9) using Machine Learning. It uses the Scikit-learn Digits Dataset, which contains 8×8 pixel images of handwritten digits.
+
+This repository contains two Machine Learning tasks completed during my Machine Learning Internship at SkillMe.
+
+The project focuses on recognizing handwritten digits (0–9) using different Machine Learning algorithms and evaluating their performance.
+
+## Week 1: Handwritten Digit Classification using KNN
+
+### Dataset
+Scikit-learn Digits Dataset (8×8 pixel images).
+
+### Algorithm
+- K-Nearest Neighbors (KNN)
+
+### Work Completed
+- Loaded and visualized handwritten digit images.
+- Split the dataset into training and testing sets.
+- Trained a KNN classifier.
+- Compared different K values (1, 3, 5, 9).
+- Evaluated model accuracy.
+
+## Week 2: Compare Models and Learn from Mistakes
+
+### Dataset
+- Scikit-learn Digits Dataset (8×8 images).
+- MNIST Dataset (28×28 images).
+
+### Machine Learning Algorithms
+- Logistic Regression
+- K-Nearest Neighbors (KNN)
+- Support Vector Classifier (SVC)
+- Random Forest
+
+### Work Completed
+- Compared four ML models using 5-fold Cross Validation.
+- Compared model performance using a bar chart.
+- Applied StandardScaler using Pipeline.
+- Generated a Confusion Matrix.
+- Identified misclassified handwritten digits.
+- Trained a model using 10,000 MNIST images.
+- Saved the trained model using Joblib.
+
+### Model Results
+
+- MNIST Dataset Training Images: 8,000
+- MNIST Dataset Testing Images: 2,000
+- MNIST Test Accuracy: 95.3%
+- Saved Model: `digit_model.joblib`
 
 ## Technologies Used
+
 - Python
 - NumPy
+- Pandas
 - Matplotlib
 - Scikit-learn
+- Joblib
 - Google Colab
+- GitHub
 
-## Machine Learning Algorithm
-K-Nearest Neighbors (KNN)
+## Repository Structure
 
-## Project Workflow
-1. Load the handwritten digits dataset.
-2. Visualize sample digit images.
-3. Split the dataset into training and testing sets.
-4. Train the KNN classifier.
-5. Compare different K values (1, 3, 5, and 9).
-6. Evaluate model accuracy.
-7. Visualize predicted and actual digits.
+```text
+Handwritten-Digit-Classification-using-KNN/
+│
+├── README.md
+├── Week1_Handwritten_Digit_Classification.ipynb
+└── Week2_Compare_Models_and_Learn_from_Mistakes.ipynb
+```
 
-## Dataset
-Scikit-learn built-in Digits Dataset:
-- Total Images: 1797
-- Image Size: 8×8 pixels
-- Features: 64 pixel values
-- Classes: 0–9
+## Learning Outcomes
 
-## Model Evaluation
-The model is evaluated using test accuracy. Different K values are compared to identify the best-performing model.
+- Understanding Machine Learning classification.
+- Comparing different classification algorithms.
+- Learning Cross Validation.
+- Understanding Feature Scaling.
+- Evaluating models using Confusion Matrix.
+- Working with the MNIST dataset.
+- Saving and loading trained ML models.
 
-## Project File
-`Week1_Handwritten_Digit_Classification.ipynb`
+## Internship
+
+Machine Learning Internship – SkillMe
 
 ## Author
+
 Aman Pal
