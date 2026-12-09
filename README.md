@@ -51,13 +51,17 @@ The project focuses on handwritten digit recognition (0–9), comparing differen
 ## Week 3: Draw-a-Digit Web App with Gradio
 
 ### Work Completed
-- Built an interactive handwritten digit recognition web app using Gradio.
-- Used the trained MNIST model from Week 2.
+- Built an interactive handwritten digit recognition web application using Gradio.
+- Loaded the trained MNIST model from Week 2.
+- Added a sketchpad to draw handwritten digits.
+- Added an image upload option for handwritten digit recognition.
 - Created an image preprocessing function.
-- Converted input images into grayscale and resized them to 28×28 pixels.
-- Added top-3 digit predictions with confidence scores.
-- Added error handling for invalid inputs.
-- Tested the application using 20 self-written handwritten digits.
+- Used OpenCV for blue-ink detection in uploaded images.
+- Cropped, resized and normalized input images.
+- Converted images into 28×28 pixel format.
+- Displayed the top-3 digit predictions with confidence scores.
+- Added error handling for empty and invalid inputs.
+- Tested the application using self-written handwritten digits.
 
 ### Real-World Testing Results
 
@@ -68,59 +72,4 @@ The project focuses on handwritten digit recognition (0–9), comparing differen
 | Incorrect Predictions | 7 |
 | Accuracy | 65% |
 
-The results show how a trained model performs on handwritten inputs created outside the original dataset.
-
-### Technologies Used in Week 3
-- Python
-- Gradio
-- NumPy
-- Pillow
-- Joblib
-
-## Technologies Used
-
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- Scikit-learn
-- Gradio
-- Pillow
-- Joblib
-- Google Colab
-- GitHub
-
-## Repository Structure
-
-```text
-Handwritten-Digit-Classification-using-KNN/
-│
-├── README.md
-├── Week1_Handwritten_Digit_Classification.ipynb
-├── Week2_Compare_Models_and_Learn_from_Mistakes.ipynb
-├── Week3_Draw_a_Digit_Web_App_with_Gradio.ipynb
-├── digit_model.joblib
-├── app.py
-└── requirements.txt
-```
-
-## Learning Outcomes
-
-- Understanding Machine Learning classification.
-- Comparing different classification algorithms.
-- Learning Cross Validation.
-- Understanding Feature Scaling.
-- Evaluating models using Confusion Matrix.
-- Working with the MNIST dataset.
-- Saving and loading trained ML models.
-- Image preprocessing for real-world inputs.
-- Building interactive applications using Gradio.
-- Evaluating model performance on handwritten digits.
-
-## Internship
-
-Machine Learning Internship – SkillMe
-
-## Author
-
-Aman Pal
+The results show how a trained model performs on handwritten inputs
