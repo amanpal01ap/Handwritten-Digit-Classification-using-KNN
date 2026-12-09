@@ -2,14 +2,14 @@
 
 ## Project Overview
 
-This repository contains two Machine Learning tasks completed during my Machine Learning Internship at SkillMe.
+This repository contains three Machine Learning tasks completed during my Machine Learning Internship at SkillMe.
 
-The project focuses on recognizing handwritten digits (0–9) using different Machine Learning algorithms and evaluating their performance.
+The project focuses on handwritten digit recognition (0–9), comparing different Machine Learning algorithms and building an interactive web application using Gradio.
 
 ## Week 1: Handwritten Digit Classification using KNN
 
 ### Dataset
-Scikit-learn Digits Dataset (8×8 pixel images).
+- Scikit-learn Digits Dataset (8×8 pixel images).
 
 ### Algorithm
 - K-Nearest Neighbors (KNN)
@@ -43,11 +43,39 @@ Scikit-learn Digits Dataset (8×8 pixel images).
 - Saved the trained model using Joblib.
 
 ### Model Results
-
-- MNIST Dataset Training Images: 8,000
-- MNIST Dataset Testing Images: 2,000
+- MNIST Training Images: 8,000
+- MNIST Testing Images: 2,000
 - MNIST Test Accuracy: 95.3%
 - Saved Model: `digit_model.joblib`
+
+## Week 3: Draw-a-Digit Web App with Gradio
+
+### Work Completed
+- Built an interactive handwritten digit recognition web app using Gradio.
+- Used the trained MNIST model from Week 2.
+- Created an image preprocessing function.
+- Converted input images into grayscale and resized them to 28×28 pixels.
+- Added top-3 digit predictions with confidence scores.
+- Added error handling for invalid inputs.
+- Tested the application using 20 self-written handwritten digits.
+
+### Real-World Testing Results
+
+| Metric | Result |
+|---|---:|
+| Total Handwritten Digits Tested | 20 |
+| Correct Predictions | 13 |
+| Incorrect Predictions | 7 |
+| Accuracy | 65% |
+
+The results show how a trained model performs on handwritten inputs created outside the original dataset.
+
+### Technologies Used in Week 3
+- Python
+- Gradio
+- NumPy
+- Pillow
+- Joblib
 
 ## Technologies Used
 
@@ -56,6 +84,8 @@ Scikit-learn Digits Dataset (8×8 pixel images).
 - Pandas
 - Matplotlib
 - Scikit-learn
+- Gradio
+- Pillow
 - Joblib
 - Google Colab
 - GitHub
@@ -67,7 +97,11 @@ Handwritten-Digit-Classification-using-KNN/
 │
 ├── README.md
 ├── Week1_Handwritten_Digit_Classification.ipynb
-└── Week2_Compare_Models_and_Learn_from_Mistakes.ipynb
+├── Week2_Compare_Models_and_Learn_from_Mistakes.ipynb
+├── Week3_Draw_a_Digit_Web_App_with_Gradio.ipynb
+├── digit_model.joblib
+├── app.py
+└── requirements.txt
 ```
 
 ## Learning Outcomes
@@ -79,6 +113,9 @@ Handwritten-Digit-Classification-using-KNN/
 - Evaluating models using Confusion Matrix.
 - Working with the MNIST dataset.
 - Saving and loading trained ML models.
+- Image preprocessing for real-world inputs.
+- Building interactive applications using Gradio.
+- Evaluating model performance on handwritten digits.
 
 ## Internship
 
