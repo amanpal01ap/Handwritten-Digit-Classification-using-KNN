@@ -35,8 +35,10 @@ def preprocess(image):
     return image_array
 
 
-def predict_digit(image):
+def predict_digit(sketch, uploaded_image):
     try:
+        image = uploaded_image if uploaded_image is not None else sketch
+
         processed_image = preprocess(image)
         probabilities = model.predict_proba(processed_image)[0]
 
@@ -46,19 +48,25 @@ def predict_digit(image):
         }
 
     except Exception as e:
-        return {"Error": 1.0}
+        return {"Error: Please draw or upload a valid digit": 1.0}
 
 
 demo = gr.Interface(
     fn=predict_digit,
-    inputs=gr.Sketchpad(
-        image_mode="L",
-        type="numpy",
-        label="Draw a Digit (0-9)"
-    ),
+    inputs=[
+        gr.Sketchpad(
+            image_mode="L",
+            type="numpy",
+            label="Draw a Digit (0-9)"
+        ),
+        gr.Image(
+            type="numpy",
+            label="Or Upload a Handwritten Digit"
+        )
+    ],
     outputs=gr.Label(num_top_classes=3, label="Predictions"),
     title="Handwritten Digit Recognition",
-    description="Draw a handwritten digit and let the AI predict it."
+    description="Draw or upload a handwritten digit to get predictions."
 )
 
 if __name__ == "__main__":
