@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-This repository contains three Machine Learning tasks completed during my Machine Learning Internship at SkillMe.
+This repository contains four Machine Learning tasks completed during my Machine Learning Internship at SkillMe.
 
 The project focuses on handwritten digit recognition (0–9), comparing different Machine Learning algorithms and building an interactive web application using Gradio.
 
@@ -72,4 +72,92 @@ The project focuses on handwritten digit recognition (0–9), comparing differen
 | Incorrect Predictions | 7 |
 | Accuracy | 65% |
 
-The results show how a trained model performs on handwritten inputs
+The results show how a trained model performs on handwritten inputs.
+
+## Week 4: Capstone – Add a Neural Network and Ship It
+
+### Dataset
+- MNIST Handwritten Digit Dataset.
+- Training Images: 60,000
+- Testing Images: 10,000
+- Image Size: 28×28 pixels.
+
+### Deep Learning Algorithm
+- Convolutional Neural Network (CNN)
+
+### CNN Architecture
+- Conv2D Layer (32 filters, 3×3 kernel, ReLU activation).
+- MaxPooling2D Layer (2×2).
+- Conv2D Layer (64 filters, 3×3 kernel, ReLU activation).
+- MaxPooling2D Layer (2×2).
+- Flatten Layer.
+- Dense Layer (64 neurons, ReLU activation).
+- Output Layer (10 neurons, Softmax activation).
+
+### Work Completed
+- Enabled GPU acceleration in Google Colab.
+- Loaded and preprocessed the MNIST dataset.
+- Normalized pixel values between 0 and 1.
+- Reshaped images for CNN input.
+- Built and trained a CNN model for 5 epochs.
+- Used validation_split of 0.1 during training.
+- Visualized training and validation accuracy.
+- Evaluated the CNN model on the MNIST test dataset.
+- Compared CNN performance with the SVC model.
+- Saved the trained CNN model as `digit_cnn.keras`.
+- Integrated SVC and CNN into the Gradio application.
+- Added a dropdown to switch between SVC and CNN.
+- Tested both models using 20 manually drawn handwritten digits.
+- Tested handwritten image uploads through the Gradio application.
+
+### Model Performance Comparison
+
+| Model | MNIST Test Accuracy |
+|---|---:|
+| SVC | 95.69% |
+| CNN | 99.03% |
+
+### Real-World Testing Results
+
+Both models were tested on 20 manually drawn handwritten digits (0–9, two rounds).
+
+| Metric | SVC | CNN |
+|---|---:|---:|
+| Total Samples | 20 | 20 |
+| Correct Predictions | 15 | 20 |
+| Incorrect Predictions | 5 | 0 |
+| Real-World Accuracy | 75% | 100% |
+
+### Final Results
+
+The CNN model achieved higher accuracy than the SVC model on both the MNIST test dataset and the manually drawn handwritten digit samples.
+
+### Saved Models
+- `digit_model.joblib` – SVC Model
+- `digit_cnn.keras` – CNN Model
+
+### Technologies Used
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+- TensorFlow / Keras
+- OpenCV
+- Gradio
+- Joblib
+- Google Colab
+
+## Conclusion
+
+Through this internship, I gained practical experience in Machine Learning, model evaluation, image preprocessing, Deep Learning, and web application development.
+
+I worked with multiple classification algorithms, compared their performance, built an interactive handwritten digit recognition application, and improved the project by integrating a CNN model alongside SVC.
+
+
+Author
+
+Aman Pal
+
+B.Tech CSE (AI & ML)
+Galgotias University
